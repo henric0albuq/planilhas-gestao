@@ -181,7 +181,6 @@ function Hero() {
             <span><strong>Seu negócio</strong><small>em perspectiva</small></span>
             <span className="live-dot" />
           </div>
-          <div className="visual-caption"><span className="caption-line" /> CONTROLE QUE VIRA DECISÃO</div>
         </div>
       </div>
       <a className="hero-scroll" href="#beneficios" aria-label="Rolar para conhecer os benefícios">
